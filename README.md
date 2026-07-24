@@ -1,72 +1,138 @@
+<div align="center">
+
 # 👋 Hi, I'm Taha
 
-## Mechatronics Engineering Student | Python Developer | Automation Enthusiast
+### Mechatronics Engineering Student | Python Developer | Automation & Embedded Systems Enthusiast
 
-I am a Mechatronics Engineering student passionate about software development,
-automation systems, embedded programming and cybersecurity.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=650&lines=Mechatronics+Engineering+Student;Python+Developer;PLC+%7C+Arduino+%7C+Linux;Building+Practical+Engineering+Solutions" />
 
----
+<br>
 
-## 🛠 Skills
+<img src="https://skillicons.dev/icons?i=python,linux,arduino,raspberrypi,git,github,vscode" />
 
-### Programming
-🐍 Python  
-⚡ C/C++  
-🤖 Arduino Programming  
-
-### Automation & Engineering
-⚙️ PLC Logo Programming  
-🔧 Mechatronics Systems  
-📐 SolidWorks (Basic)
-
-### Computer & Network
-🐧 Linux Administration  
-🌐 Network Security  
-💻 Computer Assembly & Troubleshooting
+</div>
 
 ---
 
-## 🚀 Featured Projects
+# 🧑‍💻 About Me
 
-### 🤖 Telegram VPN Shop Bot
+I am a Mechatronics Engineering student passionate about combining **software, electronics, and automation** to build practical solutions.
 
-A Telegram-based automated shop system built with Python.
+My interests include:
+
+- ⚙️ Industrial Automation
+- 🤖 Embedded Systems
+- 🐍 Python Development
+- 🔌 Microcontrollers
+- 🌐 Network & System Security
+- 🐧 Linux Systems
+
+I enjoy learning new technologies, solving technical problems, and creating projects that connect hardware and software.
+
+---
+
+# 🛠 Technical Skills
+
+## 💻 Programming
+
+| Technology | Level |
+|---|---|
+| 🐍 Python | Advanced |
+| ⚡ C/C++ | Intermediate |
+| 🤖 Arduino Programming | Advanced |
+| 📜 JavaScript | Basic |
+
+---
+
+## ⚙️ Automation & Engineering
+
+- 🔧 PLC Logo Programming
+- 🤖 Arduino & Microcontroller Systems
+- ⚡ Electronics & Circuit Design
+- 📐 SolidWorks (Basic)
+- 🏭 Industrial Automation Concepts
+- 🔩 Mechatronics Systems
+
+---
+
+## 🖥 Computer & Networking
+
+- 🐧 Linux Administration
+- 🌐 Network Fundamentals
+- 🔐 Cybersecurity Concepts
+- 💻 Computer Hardware Assembly
+- 🛠 System Troubleshooting
+
+---
+
+# 🚀 Featured Projects
+
+## 🤖 Telegram VPN Shop Bot
+
+A complete Telegram-based shop system developed with Python.
 
 Features:
-- Payment verification
-- Order management
-- Database system
-- Admin panel
 
-🔗 Repository:
-https://github.com/Tblak-9/Telegram-vpn-shop
+- 🛒 Subscription management
+- 💳 Payment verification system
+- 📦 Automated configuration delivery
+- 🗄 Database management
+- 👨‍💼 Admin management panel
+
+Repository:
+
+🔗 https://github.com/Tblak-9/Telegram-vpn-shop
 
 
 ---
 
-## 📚 Currently Learning
+# 📚 Currently Learning
 
 - Advanced Python Development
-- Cybersecurity
-- Network Engineering
-- Automation Systems
+- Cybersecurity & Networking
+- Industrial Automation
+- Embedded Linux
+- German Language 🇩🇪
+
+---
+
+# 🌍 Languages
+
+🇮🇷 Persian — Native
+
+🇬🇧 English — Intermediate
+
+🇩🇪 German — Learning
 
 
 ---
 
-## 📊 GitHub Stats
+# 📊 GitHub Statistics
 
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,linux,arduino,git,github,vscode,raspberrypi,qt,ubuntu" />
+<img src="https://github-readme-stats.vercel.app/api?username=Tblak-9&show_icons=true&theme=transparent" />
 
-## 📫 Contact
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tblak-9&layout=compact&theme=transparent" />
 
-Email: your-email@example.com
-
-LinkedIn:
-your-linkedin
+</div>
 
 
 ---
 
-⭐ Always learning, building and improving.
+# 📫 Contact
+
+📧 Email: YOUR_EMAIL
+
+💼 LinkedIn: YOUR_LINKEDIN
+
+
+---
+
+<div align="center">
+
+### 🚀 Always learning. Always building.
+
+⭐ Thanks for visiting my profile!
+
+</div>
