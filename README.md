@@ -56,7 +56,6 @@ https://github.com/Tblak-9/Telegram-vpn-shop
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tblak-9&show_icons=true)
 
 <img src="https://skillicons.dev/icons?i=python,linux,arduino,git,github,vscode,raspberrypi" />---
 
