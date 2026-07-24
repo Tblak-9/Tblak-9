@@ -1,16 +1,74 @@
-## Hi there 👋
+# 👋 Hi, I'm Taha
 
-<!--
-**Tblak-9/Tblak-9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Mechatronics Engineering Student | Python Developer | Automation Enthusiast
 
-Here are some ideas to get you started:
+I am a Mechatronics Engineering student passionate about software development,
+automation systems, embedded programming and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Skills
+
+### Programming
+🐍 Python  
+⚡ C/C++  
+🤖 Arduino Programming  
+
+### Automation & Engineering
+⚙️ PLC Logo Programming  
+🔧 Mechatronics Systems  
+📐 SolidWorks (Basic)
+
+### Computer & Network
+🐧 Linux Administration  
+🌐 Network Security  
+💻 Computer Assembly & Troubleshooting
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Telegram VPN Shop Bot
+
+A Telegram-based automated shop system built with Python.
+
+Features:
+- Payment verification
+- Order management
+- Database system
+- Admin panel
+
+🔗 Repository:
+https://github.com/Tblak-9/Telegram-vpn-shop
+
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Python Development
+- Cybersecurity
+- Network Engineering
+- Automation Systems
+
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tblak-9&show_icons=true)
+
+
+---
+
+## 📫 Contact
+
+Email: your-email@example.com
+
+LinkedIn:
+your-linkedin
+
+
+---
+
+⭐ Always learning, building and improving.
