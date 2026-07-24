@@ -57,7 +57,7 @@ https://github.com/Tblak-9/Telegram-vpn-shop
 ## 📊 GitHub Stats
 
 
-<img src="https://skillicons.dev/icons?i=python,linux,arduino,git,github,vscode,raspberrypi" />---
+<img src="https://skillicons.dev/icons?i=python,linux,arduino,git,github,vscode,raspberrypi,QT" />
 
 ## 📫 Contact
 
