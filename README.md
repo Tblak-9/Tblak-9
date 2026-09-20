@@ -147,10 +147,8 @@ Repository:
 # 📫 Contact
 
 📧 Email:
-YOUR_EMAIL
+mtssalehi31@gmail.com
 
-💼 LinkedIn:
-YOUR_LINKEDIN
 
 
 ---
